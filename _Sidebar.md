@@ -1,6 +1,6 @@
 #### **Core Concepts**
 
-* [Home](Home) *(<- You might want to create a landing page)*
+* [Home](Home)
 * [Creating a `GameContext`](Creating-a-GameContext)
 * [Understanding the `GameContext`](Understanding-the-GameContext)
 * [Dependency Injection](Dependency-Injection)
