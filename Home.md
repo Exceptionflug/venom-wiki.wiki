@@ -18,32 +18,29 @@ Venom aims to accelerate your development process by providing a solid foundatio
 Venom is built around several core components and features. Explore the wiki using the sidebar or the links below to learn more:
 
 * **Game Structure:** Understand the fundamental building blocks:
-    * [`GameContext`](Understanding-the-GameContext): The central hub holding all game state and services.
-    * [`GameBehaviour`](Game-Behaviour): Defines the overall lifecycle and initialization for your game mode.
-    * [`GamePhase`](Game-Phases): Represents distinct stages within your game (Lobby, Ingame, etc.).
+    * [`GameContext`](The-GameContext): The central hub holding all game state and services.
+    * [`GameBehaviour`](Game-behaviours): Defines the overall lifecycle and initialization for your game mode.
+    * [`GamePhase`](Game-phases): Represents distinct stages within your game (Lobby, Ingame, etc.).
 * **[Dependency Injection](Dependency-Injection):** Leverage Google Guice for automatic dependency management using annotations like `@Inject` and `@Singleton`.
 * **Configuration:** Easily manage settings:
-    * [`game.yml`](game.yml-Configuration): Configure core game parameters.
-    * [Map Configuration](Map-Configuration): Define map-specific settings like spawns.
+    * [`game.yml`](Game-configuration): Configure core game parameters.
+    * [Map Configuration](Map-configuration): Define map-specific settings like spawns.
 * **Player & Teams:** Manage players and optional teams:
-    * [`GamePlayer`](Game-Player): An enhanced wrapper around Bukkit's Player.
-    * [Team System](Team-System): Built-in support for team colors, management, and balancing.
+    * [`GamePlayer`](The-GamePlayer): An enhanced wrapper around Bukkit's Player.
+    * [Team System](TeamContext-and-GameTeam): Built-in support for team colors, management, and balancing.
 * **Map System:** Handle map loading and management:
-    * [Map Loading & `MapPool`](Map-Loading-and-MapPool): Flexible system for loading maps from various sources.
-* **[Internationalization (i18n)](Internationalization-(i18n)):** Easily support multiple languages in your game messages.
-* **[Built-in Features](Built-in-Features):** Utilities for common tasks:
-    * Cooldowns
-    * Countdowns
-    * Interactive Hotbar Items
-* **[Event System](Event-System):** Utilize Venom's custom events to hook into specific game lifecycle moments.
+    * [Map Loading & `MapPool`](Map-loading): Flexible system for loading maps from various sources.
+* **[Internationalization (i18n)](Internationalization):** Easily support multiple languages in your game messages.
+* **[Built-in Features](Features-(Countdown,-HotbarItems,-Cooldown)):** Utilities for common tasks like Cooldowns, Countdowns, and interactive Hotbar Items.
+* **[Game Events](Game-events):** Utilize Venom's custom events to hook into specific game lifecycle moments.
 
 ## Getting Started
 
 The best way to start developing with Venom is by setting up the core of your game:
 
-1.  **Learn how to create the `GameContext`:** This is the heart of your application. See the **[Creating a `GameContext`](Creating-a-GameContext)** page.
-2.  **Understand the `GameContext`:** Dive deeper into what the `GameContext` provides on the **[Understanding the `GameContext`](Understanding-the-GameContext)** page.
-3.  **Explore Configuration:** Familiarize yourself with the **[`game.yml` Configuration](game.yml-Configuration)**.
+1.  **Follow the [Getting started](Getting-started) guide.** This will likely cover initial setup and creating your first `GameContext`.
+2.  **Understand the `GameContext`:** Dive deeper into what the `GameContext` provides on the **[Understanding the `GameContext`](The-GameContext)** page.
+3.  **Explore Configuration:** Familiarize yourself with the **[`game.yml` Configuration](Game-configuration)**.
 
 ## Navigating the Wiki
 
