@@ -18,7 +18,7 @@ This annotation marks a class as a component that should be managed by Guice as 
 package com.myplugin.services;
 
 import de.exceptionflug.projectvenom.game.aop.Singleton;
-import javax.inject.Inject;
+import com.google.inject.Inject;
 
 @Singleton
 public class MyService {
